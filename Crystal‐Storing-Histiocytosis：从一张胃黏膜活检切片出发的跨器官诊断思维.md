@@ -3,20 +3,19 @@
 魏建华 广州华银医学检验中心 weijianhualai@gmail.com
   
 **引言：一张"不太对劲"的胃黏膜活检**  
-
-<img width=100% alt="Snip20260515_91" src="https://github.com/user-attachments/assets/3b5dcb28-402c-4e00-994e-9c3ceb4cafc8" />
-<img width=100% alt="Snip20260515_87" src="https://github.com/user-attachments/assets/8d9d4f70-75a9-4ada-b44a-26e343c83ba8" />
-<img width=100% alt="Snip20260515_86" src="https://github.com/user-attachments/assets/9f8caec4-50a9-4e5a-b1f8-60d61f0d62ab" />
-<img width=100% alt="Snip20260515_85" src="https://github.com/user-attachments/assets/c52ec934-1489-4b02-874f-fd897796a757" />
-<img width=100% alt="Snip20260515_89" src="https://github.com/user-attachments/assets/50c52c38-383c-476e-bec2-2eed0a945941" />
-
   
 一位资深胃肠病理学家在社交媒体上分享了一例胃黏膜活检：低倍镜下，黏膜固有层被大量胞浆均匀红染的细胞弥漫充填，胃小凹被挤压变形，腺体结构明显减少；高倍镜下，这些细胞的胞浆内含有类似Russell小体的嗜酸性颗粒样包涵体；Kappa/Lambda免疫组化染色显示Lambda强于Kappa。诊断为**crystal-storing histiocytosis（CSH）**，并明确提示：患者需要接受浆细胞疾病或其他lambda限制性B细胞肿瘤的系统评估 (PMID: 29878935)。  
   
 CSH名称具有描述性且听起来无害；然而，高达约90%的病例与潜在的淋巴增殖性疾病或浆细胞疾病相关（Dogan et al., Head Neck Pathol 2012, PMID: 22430767，80例文献综述；引自Hamadeh 2021, doi:10.1002/dc.24755; Balakrishna 2016, doi:10.1002/hed.24321），如多发性骨髓瘤、淋巴浆细胞淋巴瘤或意义不明的单克隆γ球蛋白血症 (PMID: 33891423引述Dogan等人80例综述数据; PMID: 38815940, doi:10.1111/cup.14625)。换句话说，CSH是一种未被充分认识的副肿瘤现象，了解CSH有助于发现隐匿性恶性肿瘤。轻微的CSH可能被忽略，而广泛的CSH可能掩盖伴随的**表达单克隆免疫球蛋白的淋巴造血系统肿瘤**。  
   
 本文以这张胃黏膜活检为起点，结合近年文献进展和多器官系统的病理教科书收录，梳理CSH从病理生理机制、形态学识别到分子病理确认的完整诊断逻辑。  
-  
+
+
+<img width=100% alt="Snip20260515_91" src="https://github.com/user-attachments/assets/3b5dcb28-402c-4e00-994e-9c3ceb4cafc8" />
+<img width=100% alt="Snip20260515_87" src="https://github.com/user-attachments/assets/8d9d4f70-75a9-4ada-b44a-26e343c83ba8" />
+<img width=100% alt="Snip20260515_86" src="https://github.com/user-attachments/assets/9f8caec4-50a9-4e5a-b1f8-60d61f0d62ab" />
+<img width=100% alt="Snip20260515_85" src="https://github.com/user-attachments/assets/c52ec934-1489-4b02-874f-fd897796a757" />
+<img width=100% alt="Snip20260515_89" src="https://github.com/user-attachments/assets/50c52c38-383c-476e-bec2-2eed0a945941" /> 
 ---  
   
 **第一部分：病理生理机制——多假说并存，尚无定论**  
