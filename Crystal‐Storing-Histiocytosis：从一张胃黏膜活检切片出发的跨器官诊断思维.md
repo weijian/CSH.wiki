@@ -1,5 +1,6 @@
 ### Crystal-Storing Histiocytosis：从一张胃黏膜活检切片出发的跨器官诊断思维
 
+魏建华 广州华银医学检验中心 weijianhualai@gmail.com
   
 **引言：一张"不太对劲"的胃黏膜活检**  
   
