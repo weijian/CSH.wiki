@@ -3,6 +3,12 @@
 魏建华 广州华银医学检验中心 weijianhualai@gmail.com
   
 **引言：一张"不太对劲"的胃黏膜活检**  
+
+<img width=100% alt="Snip20260515_91" src="https://github.com/user-attachments/assets/3b5dcb28-402c-4e00-994e-9c3ceb4cafc8" />
+<img width=100% alt="Snip20260515_87" src="https://github.com/user-attachments/assets/8d9d4f70-75a9-4ada-b44a-26e343c83ba8" />
+<img width=100% alt="Snip20260515_85" src="https://github.com/user-attachments/assets/c52ec934-1489-4b02-874f-fd897796a757" />
+<img width=100% alt="Snip20260515_89" src="https://github.com/user-attachments/assets/50c52c38-383c-476e-bec2-2eed0a945941" />
+
   
 一位资深胃肠病理学家在社交媒体上分享了一例胃黏膜活检：低倍镜下，黏膜固有层被大量胞浆均匀红染的细胞弥漫充填，胃小凹被挤压变形，腺体结构明显减少；高倍镜下，这些细胞的胞浆内含有类似Russell小体的嗜酸性颗粒样包涵体；Kappa/Lambda免疫组化染色显示Lambda强于Kappa。诊断为**crystal-storing histiocytosis（CSH）**，并明确提示：患者需要接受浆细胞疾病或其他lambda限制性B细胞肿瘤的系统评估 (PMID: 29878935)。  
   
